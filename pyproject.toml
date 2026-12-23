@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tenbin"
+version = "0.1.0"
+description = "Does one sentence support, contradict, or say nothing about another?"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "huggingface-hub",
+    "numpy",
+    "onnxruntime",
+    "tokenizers>=0.20,<1",  # 1.0 has a different interface, and says it is not for release yet
+]
+
+[project.optional-dependencies]
+dev = ["onnx", "pytest"]
+
+[project.scripts]
+tenbin = "tenbin.cli:main"

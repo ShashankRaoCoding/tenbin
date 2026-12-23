@@ -67,7 +67,3 @@ The tests use a toy model, so they need no download.
 ## Licence
 
 [Apache 2.0](LICENSE). The model is a separate download with its own licence, also Apache 2.0; it is built on Microsoft's [DeBERTa](https://huggingface.co/microsoft/deberta-v3-xsmall), which is MIT.
-
-## Licence
-
-[Apache 2.0](LICENSE), the same as kenrei. The model is downloaded separately and has its own licence, also Apache 2.0.

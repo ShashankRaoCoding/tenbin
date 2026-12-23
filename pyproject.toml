@@ -8,6 +8,8 @@ version = "0.1.0"
 description = "Does one sentence support, contradict, or say nothing about another?"
 readme = "README.md"
 requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 dependencies = [
     "huggingface-hub",
     "numpy",
